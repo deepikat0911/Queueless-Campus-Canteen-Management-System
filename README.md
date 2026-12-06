@@ -8,9 +8,8 @@
 
 ## 🌐 Live Website
 
-**Visit QueueLess:** https://YOUR-LIVE-WEBSITE-LINK.vercel.app
+**Visit QueueLess:** https://swynex-complete-deployed-applicatio-ebon.vercel.app/
 
-> Replace the placeholder above with your actual deployed Vercel URL.
 
 ## 📌 About the Project
 
@@ -184,10 +183,7 @@ QueueLess aims to transform the traditional campus canteen into a smart digital 
 
 **Deepika T**
 
-B.E. Computer Science and Engineering
-
 - GitHub: https://github.com/deepikat0911
-- LinkedIn: https://www.linkedin.com/in/deepika-t-283439381
 
 ---
 
